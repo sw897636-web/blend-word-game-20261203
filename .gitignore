@@ -1,1 +1,2 @@
+# Local build output: `MAKEFUN_OUTPUT_DIR=out node main.ts` writes here.
 out/
